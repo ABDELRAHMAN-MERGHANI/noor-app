@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./web-D-a9d48q.js","./index-CXwuZVLc.js","./index-D1A5kaH_.css"])))=>i.map(i=>d[i]);
+import{r as e,_ as t}from"./index-CXwuZVLc.js";import{f as r}from"./synapse-akrKn89j.js";const a=e("Geolocation",{web:()=>t(()=>import("./web-D-a9d48q.js"),__vite__mapDeps([0,1,2]),import.meta.url).then(o=>new o.GeolocationWeb)});r();export{a as Geolocation};

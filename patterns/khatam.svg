@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+  <!-- NOOR khatam lattice tile: eight-pointed stars joined by a square grid. Tint with CSS (mask-image) or edit the stroke. -->
+  <g fill="none" stroke="#B8975A" stroke-width="0.9">
+    <path d="M24 10L38 24L24 38L10 24Z"/>
+    <path d="M14.1 14.1H33.9V33.9H14.1Z"/>
+    <path d="M38 24H48M0 24H10M24 0V10M24 38V48M33.9 33.9L48 48M0 0L14.1 14.1M33.9 14.1L48 0M0 48L14.1 33.9"/>
+  </g>
+</svg>

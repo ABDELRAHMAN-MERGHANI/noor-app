@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>نور — NOOR</title>
+    <meta name="description" content="نور: أوقات الصلاة، الأذكار، أسماء الله الحسنى، المسبحة الرقمية، اتجاه القبلة والتقويم الهجري — NOOR, an Islamic companion app." />
+    <meta name="theme-color" content="#0E3B2E" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#061611" media="(prefers-color-scheme: dark)" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="./icons/icon-192.png" type="image/png" sizes="192x192" />
+    <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="نور" />
+    <script>
+      // Apply saved language and theme before first paint (avoids a flash of the wrong theme/direction).
+      (function () {
+        try {
+          var s = JSON.parse(localStorage.getItem('noor.settings.v1') || '{}');
+          var lang = s.language === 'en' ? 'en' : 'ar';
+          var root = document.documentElement;
+          root.lang = lang;
+          root.dir = lang === 'ar' ? 'rtl' : 'ltr';
+          var mode = s.theme || 'system';
+          var dark = mode === 'dark' || (mode === 'system' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+          if (dark) root.classList.add('dark');
+          // Inside the Android/iOS app Capacitor's bridge exists before this script runs.
+          var w = window;
+          var platform = w.androidBridge ? 'android' : w.webkit && w.webkit.messageHandlers && w.webkit.messageHandlers.bridge ? 'ios' : 'web';
+          root.setAttribute('data-platform', platform);
+          if (platform !== 'web') root.classList.add('native');
+        } catch (e) {}
+      })();
+    </script>
+    <script type="module" crossorigin src="./assets/index-CXwuZVLc.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-D1A5kaH_.css">
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>
+      <p style="padding:24px;font-family:sans-serif">يحتاج تطبيق نور إلى تفعيل JavaScript. NOOR needs JavaScript to run.</p>
+    </noscript>
+  </body>
+</html>
